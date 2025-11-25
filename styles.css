@@ -1,0 +1,164 @@
+html{
+    box-sizing: border-box;
+}
+
+*,
+::after,
+::before {
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+    font-family: "Roboto", sans-serif;
+    color: #222;
+}
+
+main{
+    margin: 0 auto;
+    width: 400px;
+}
+
+h1{
+    font-size: 48px;
+    font-weight: 900;
+    line-height: 60px;
+}
+
+.articles-wrapper p{
+    font-size: 22px;
+    margin: 0;
+}
+
+.article{
+    padding: 15px;
+    margin-bottom: 12px;
+    border-radius: 5px;
+    font-size: 22px;
+    font-weight: 500;
+}
+
+.green{
+    background-color: #E5FDEA;
+}
+
+.yellow{
+    background-color: #FCFDD6;
+}
+
+.blue{
+    background-color: #E5F9FE;
+}
+
+.pink{
+    background-color: #FCF1FE;
+}
+
+h3{
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 30px;
+}
+
+img{
+    width: 100%;
+    height: auto;
+}
+
+.wrapper > p:last-of-type{
+    font-size: 18px;
+    line-height: 28px;
+}
+
+.modal{
+    width: 350px;
+    height: 420px;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border-radius: 5px;
+    box-shadow: 0px 0px 6px 2px #666;;
+    background-color: #212529;
+    color: whitesmoke;
+    display: none;
+}
+
+.close-btn-modal-container{
+    margin: 9px;
+    text-align: right;
+}
+
+.close-btn{
+    color: whitesmoke;
+    font-size: 22px;
+    font-weight: bold;
+    background-color: transparent;
+    border: 1px solid transparent;
+}
+
+.close-btn:hover,
+.close-btn:active{
+    color: red;
+    cursor: pointer;
+}
+
+.close-btn:disabled{
+    color: whitesmoke;
+    opacity: 0.2;
+    cursor: not-allowed;
+}
+
+.inner-modal{
+    padding: 0 30px;
+}
+
+.inner-modal h2{
+    margin-top: 0;
+}
+
+.inner-modal p{
+    font-size: 18px;
+    line-height: 23px;
+}
+
+.inner-modal input{
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 10px;
+    border-radius: 3px;
+    border: 1px solid #212529;
+}
+
+.btns-wrapper{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.btns-wrapper button{
+    padding: 10px 24px;
+    cursor: pointer;
+    text-align: center;
+    margin-top: 10px;
+    border: 2px solid seagreen;
+}
+
+.modal-btns-reverse{
+    flex-direction: row-reverse;
+}
+
+.modal-text{
+    text-align: center;
+    height: 140px;
+}
+
+.idiot-gif{
+    box-shadow: 1px 1px 3px #999;
+    border-radius: 5px;
+}
+
+.modal-display-name{
+    color: fuchsia;
+}
